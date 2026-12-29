@@ -3,92 +3,92 @@
         {
             "cardBg": "https://danielpatrickkoenig.github.io/shared-app-resources/gemquest1.png",
             "bg": ["#06757e", "#a32dc1"],
-            "title": "Dentsu Gemquest",
-            "description": "Dentsu GemQuest is a promotional game created to promote Dentsu’s research on gaming. It is built using Vue js, Pixi js and Three js.",
-            "contribution": "I was responsible for the development of all UI functionality, all the CSS and all the mechanics of the game. Additionally I rigged the model of the crossbow.",
-            "mostProudOf": "This game was an internal initiative that was later successfully used to sell similar games to clients.",
+            "title": "Dentsu GemQuest",
+            "description": "Promotional game showcasing Dentsu’s gaming research, built with Vue.js, PixiJS, and Three.js (WebGL).",
+            "contribution": "Developed all UI functionality, CSS, and game mechanics, and rigged the 3D crossbow model.",
+            "mostProudOf": "What began as an internal initiative was later used successfully to sell similar games to clients.",
             "link": "https://eprize-content.s3.amazonaws.com/dentsugemquest/index.html"
         },
         {
-            "cardBg": "https://danielpatrickkoenig.github.io/shared-app-resources/subway1.png",
-            "bg": ["#fab915", "#008938"],
-            "title": "Subway Footlong Season",
-            "description": "Subway Footlong Season was a promotional microsite that offered subway members the opportunity to win prizes. It is built using Vue js and Three js with a Node js server side.",
-            "contribution": "Working on a team of developers, I was responsible for contributing to the UI development, contributing to the CSS styling, constituting to animation, contributing to front-end API integration, all 3D modeling and all 3D rigging.",
-            "mostProudOf": "The client requested a falling potato chip animation between the game result and the reveal of the prize the user had won. The animation was created in three js using 3D potato chips. It turned out to be quite realistic and the client was overjoyed.",
-            "video": "video_subway"
+            "cardBg": "https://danielpatrickkoenig.github.io/shared-app-resources/dq_school_of_blizardry.png",
+            "bg": ["#00539f", "#e31837"],
+            "title": "DQ Memory Magic",
+            "description": "Promotional memory-matching game for DQ with a magic school theme, built with Three.js (WebGL), Vue.js, Node.js, vanilla JavaScript, and Sass.",
+            "contribution": "Built the entire Memory Magic game, including the game engine and animations, and handled most of the front-end flow and styling.",
+            "mostProudOf": "Rescuing a major part of the game with a rebuild. The rotating, undulating cards were originally built with CSS and a little JavaScript that added and removed classes, but they were glitchy. The problem persisted after I tried the 'will-change' property, rounded transformation values to whole numbers, and confirmed I was using 'backface-visibility'. I quickly recreated that part of the game using a Three.js rapid prototyping library I had built years earlier.",
+            "video": "dq_sb"
         },
         {
             "cardBg": "https://danielpatrickkoenig.github.io/shared-app-resources/gcsym.png",
             "bg": ["#112211", "#112211"],
-            "title": "Gamecube Data Symulator",
-            "description": "The Gamecube Data Symulator is particle based data visualization with multiple data sorting features, filters and a search functionality. It was developed using react for the site and python for the data preparation.",
-            "contribution": "As the sole developer I was responsible for processing the data, cleaning the data, developing the data sorting algorithms, developing the UI and creating the css styling.",
-            "mostProudOf": "This project was done just for fun. It was an opportunity to use my python skills and my front end development skills.",
+            "title": "GameCube Data Simulator",
+            "description": "Interactive particle-based data visualization with multiple sorting options, filters, and search. Built with React, with data preparation in Python.",
+            "contribution": "Sole developer across the full project: data processing and cleaning, sorting algorithms, UI development, and CSS styling.",
+            "mostProudOf": "Building it purely for fun, as an opportunity to combine my Python and front-end development skills.",
             "link": "https://danielpatrickkoenig.github.io/n64-sym/build/index.html"
         },
         {
             "cardBg": "https://danielpatrickkoenig.github.io/shared-app-resources/kovak.png",
             "bg": ["#d4e9e2", "#513d2c"],
             "title": "Spirit of Kovak",
-            "description": "Spirit of Kovak was a game made as kind of a joke for a D&D campaign I participate in. In this campaign a bard named Kovak had died in our very first session after falling into a pit. I created the game to celebrate the character and for the other players to have a laugh. It was created in Vue js.",
-            "contribution": "I was responsible for developing the game engine, developing the UI and the css styling. I was also responsible for the design.",
-            "mostProudOf": "I am most proud of the joy that it created for the other players in the campaign.",
+            "description": "Browser game built in Vue.js to celebrate Kovak, a bard from my D&D campaign who fell into a pit and died in our very first session.",
+            "contribution": "Designed and developed the game, including the game engine, UI, and CSS styling.",
+            "mostProudOf": "The joy and laughter it brought to the other players in the campaign.",
             "link": "https://danielpatrickkoenig.github.io/spirit-of-kovak/dist/index.html"
         },
         {
             "cardBg": "https://danielpatrickkoenig.github.io/shared-app-resources/crisscrosscrush.png",
             "bg": ["#0066ee", "#0066ee"],
             "title": "Criss Cross Crush",
-            "description": "Criss Cross Crush is a grid based puzzle game in which the user can move blocks by sliding entire rows and columns. The object of the game is to create the specified patterns to destroy groups of blocks. It was built using Vue.js but the game engine is a platform agnostic JavaScript application.",
-            "contribution": "As the sole developer, I was responsible for developing the game engine, UI development and the CSS styling.",
-            "mostProudOf": "My favorite part of this project was creating the block sliding game engine and the renderless component to allow any type of block sliding game..",
+            "description": "Grid-based puzzle game where players slide entire rows and columns to form target patterns and destroy groups of blocks. Built with Vue.js on a platform-agnostic JavaScript game engine.",
+            "contribution": "Sole developer: built the game engine, UI, and CSS styling.",
+            "mostProudOf": "Architecting the block-sliding game engine and a reusable renderless component that supports any type of block-sliding game.",
             "link": "https://danielpatrickkoenig.github.io/criss-cross-demo/dist/index.html"
         },
         {
-            "cardBg": "https://danielpatrickkoenig.github.io/shared-app-resources/cope1.png",
-            "bg": ["#715c35", "#715c35"],
-            "title": "Altria Loyalty",
-            "description": "Altria Loyalty was a suite of loyalty programs for several Altria brands. The project was built using Vue js and Node js.",
-            "contribution": "I was part of a team that developed a module library used across several Altria loyalty programs. As a part of the dev team for each loyalty program, I was responsible for contributing to UI development, contributing to integrating the module, contributing to API integration and contributing to CSS styling.",
-            "mostProudOf": "I am most proud of the creation of the library and the components used across the loyalty programs.",
-            "video": "video_altria"
+            "cardBg": "https://danielpatrickkoenig.github.io/shared-app-resources/pipe-connector.png",
+            "bg": ["#e9f4a0", "#e9f4a0"],
+            "title": "Pipe Connector",
+            "description": "Browser-based puzzle game where players connect pipe pieces to complete a continuous path. Built with Vue.js, Sass, and vanilla JavaScript, using Claude Code for AI-assisted development.",
+            "contribution": "Built the game development agent and authored its constitution, producing a game engine that I could easily debug and edit where needed. Also skinned the game.",
+            "mostProudOf": "How well I drafted the constitution for the game development agent. It made the process seamless and turned Claude into a great collaborator.",
+            "link": "https://danielpatrickkoenig.github.io/pipes/dist/"
         },
         {
             "cardBg": "https://danielpatrickkoenig.github.io/shared-app-resources/dunkin1.png",
             "bg": ["#ef6a00", "#c63663"],
-            "title": "Dunkin Summer",
-            "description": "Dunkin Summer Golf was a promotional microsite that offered users the opportunity to win prizes. It is built using Vue js, Pixi js and Three js with a Node js server side.",
-            "contribution": "Being one the members of the development team, I was responsible for contributing to the UI Development, contributing to the CSS styling, developing the animation, contributing to front-end API integration, contributing to 3D modeling and the development of the mini golf game.",
-            "mostProudOf": "I am most proud of the mini golf game entirely developed in Three js.",
+            "title": "Dunkin' Summer",
+            "description": "Promotional prize-giveaway microsite featuring a mini golf game, built with Vue.js, PixiJS, and Three.js (WebGL) on a Node.js back end.",
+            "contribution": "As a member of the development team, developed the animation and the mini golf game, and contributed to UI development, CSS styling, front-end API integration, and 3D modeling.",
+            "mostProudOf": "The mini golf game, developed entirely in Three.js.",
             "demo": "https://danielpatrickkoenig.github.io/shared-app-resources/dunkin_summer_golf/build/index.html"
         },
         {
             "cardBg": "https://danielpatrickkoenig.github.io/shared-app-resources/dunkin2.png",
             "bg": ["#ef6a00", "#ef6a00"],
-            "title": "Dunkin at Home Extras",
-            "description": "Dunkin at Home Extras is a loyalty program that gives users an opportunity to participate in activities, upload receipts and earn rewards. It is built using Vue js and Node Js",
-            "contribution": "Having been a member of the original development team I was responsible for contributing to UI development, css styling and api integration.",
-            "mostProudOf": "I am most proud of refining the drawer functionality to function properly. The drawer was a problem area during the build. I made it my mission to get it to work as gracefully as possible.",
+            "title": "Dunkin' at Home Extras",
+            "description": "Loyalty program where users complete activities, upload receipts, and earn rewards. Built with Vue.js and Node.js.",
+            "contribution": "As an original member of the development team, contributed to UI development, CSS styling, and API integration.",
+            "mostProudOf": "Solving a problem area in the build: I made it my mission to get the drawer component working properly and as gracefully as possible.",
             "link": "https://www.dunkinextras.com"
         },
         {
             "cardBg": "https://danielpatrickkoenig.github.io/shared-app-resources/synchrony1.png",
             "bg": ["#006899", "#fbc600"],
             "title": "Synchrony Let's Get Digital",
-            "description": "Synchrony Let’s Get Digital was a promotional microsite that offered members the opportunity to win prizes. It is built using Vue js, with a Node js server side. The pachinko game depended on an app built using React, Three js and Cannon js to create simulations of the falling pachinko ball.",
-            "contribution": "Working on the development team, I was responsible for contributing to the UI Development, contributing to the CSS styling, contributing to the animations, contributing to front-end API integration, creating the simulator that provided all the scenarios used by the game.",
-            "mostProudOf": "This game needed to allow users to drop the ball from any position and then fall to a predetermined bucket, provided by the API. It used the Cannon js physics engine to simulate multiple scenarios for every start position leading to all 5 buckets. The result was an experience that looked random and spontaneous.",
+            "description": "Promotional prize-giveaway microsite for Synchrony members, built with Vue.js on a Node.js back end. Its pachinko game relied on a companion React, Three.js, and Cannon.js app that simulated the falling ball.",
+            "contribution": "As part of the development team, built the simulator that provided every scenario used by the game, and contributed to UI development, CSS styling, animation, and front-end API integration.",
+            "mostProudOf": "Solving a hard physics problem: players could drop the ball from any position, yet it had to land in an API-determined bucket. Using Cannon.js to simulate multiple scenarios from every start position to all five buckets made the outcome look random and spontaneous.",
             "video": "video_synchronyLGD"
         },
         {
-            "cardBg": "https://danielpatrickkoenig.github.io/shared-app-resources/oreo1.png",
-            "bg": ["#0058c", "#05AEFF"],
-            "title": "Oreo 110th Birthday",
-            "description": "Oreo 110th Birthday  was a promotional microsite that offered users the opportunity to win prizes. It is built using Javascript and Perl.",
-            "contribution": "As part of the development team, I was responsible for contributing to the UI Development, contributing to the CSS styling, and the majority of animation.",
-            "mostProudOf": "The sprinkle confetti. This was achieved entirely with CSS. I developed a tool that allowed for the placement of the confetti with custom configurations for different pages. These configurations were parsed into CSS variables and plugged into a mixin that rendered and animated them.",
-            "video": "video_oreo"
+            "cardBg": "https://danielpatrickkoenig.github.io/shared-app-resources/brick-breaker.png",
+            "bg": ["#ffd956", "#ffd956"],
+            "title": "Brick Breaker",
+            "description": "Browser-based arcade game where players use a paddle to bounce a ball and break bricks, developed with an AI agent that I built and guided.",
+            "contribution": "Built the game development agent and authored its constitution, producing a game engine that I could easily debug and edit where needed. Also skinned the game.",
+            "mostProudOf": "The quality of the constitution I drafted for the game development agent, which made the process seamless and turned Claude into a great collaborator.",
+            "link": "https://danielpatrickkoenig.github.io/brick-breaker/dist/"
         }
     ]
 }
