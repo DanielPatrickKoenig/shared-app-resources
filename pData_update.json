@@ -16,7 +16,7 @@
             "description": "Promotional memory-matching game for DQ with a magic school theme. Built with [technologies].",
             "contribution": "[Your role, e.g. Member of the development team]: responsible for [game mechanics, UI development, animation, CSS styling, API integration].",
             "mostProudOf": "[The feature or challenge you are most proud of, and why.]",
-            "video": "https://danielpatrickkoenig.github.io/shared-app-resources/dq_sb.mp4"
+            "video": "dq_sb"
         },
         {
             "cardBg": "https://danielpatrickkoenig.github.io/shared-app-resources/gcsym.png",
