@@ -13,9 +13,9 @@
             "cardBg": "https://danielpatrickkoenig.github.io/shared-app-resources/dq_school_of_blizardry.png",
             "bg": ["#00539f", "#e31837"],
             "title": "DQ Memory Magic",
-            "description": "Promotional memory-matching game for DQ with a magic school theme. Built with [technologies].",
-            "contribution": "[Your role, e.g. Member of the development team]: responsible for [game mechanics, UI development, animation, CSS styling, API integration].",
-            "mostProudOf": "[The feature or challenge you are most proud of, and why.]",
+            "description": "Promotional memory-matching game for DQ with a magic school theme, built with Three.js (WebGL), Vue.js, Node.js, vanilla JavaScript, and Sass.",
+            "contribution": "Built the entire Memory Magic game, including the game engine and animations, and handled most of the front-end flow and styling.",
+            "mostProudOf": "Rescuing a major part of the game with a rebuild. The rotating, undulating cards were originally built with CSS and a little JavaScript that added and removed classes, but they were glitchy. The problem persisted after I tried the 'will-change' property, rounded transformation values to whole numbers, and confirmed I was using 'backface-visibility'. I quickly recreated that part of the game using a Three.js rapid prototyping library I had built years earlier (https://github.com/DanielPatrickKoenig/Three-builder).",
             "video": "dq_sb"
         },
         {
@@ -47,11 +47,11 @@
         },
         {
             "cardBg": "https://danielpatrickkoenig.github.io/shared-app-resources/pipe-connector.png",
-            "bg": ["#112233", "#112233"],
+            "bg": ["#e9f4a0", "#e9f4a0"],
             "title": "Pipe Connector",
-            "description": "Browser-based puzzle game where players connect pipe pieces to complete a continuous path. Built with [technologies].",
-            "contribution": "[Your role, e.g. Sole developer]: responsible for [game logic, UI development, CSS styling].",
-            "mostProudOf": "[The feature or challenge you are most proud of, and why.]",
+            "description": "Browser-based puzzle game where players connect pipe pieces to complete a continuous path. Built with Vue.js, Sass, and vanilla JavaScript, using Claude Code for AI-assisted development.",
+            "contribution": "Built the game development agent and authored its constitution, producing a game engine that I could easily debug and edit where needed. Also skinned the game.",
+            "mostProudOf": "How well I drafted the constitution for the game development agent. It made the process seamless and turned Claude into a great collaborator.",
             "link": "https://danielpatrickkoenig.github.io/pipes/dist/"
         },
         {
@@ -83,11 +83,11 @@
         },
         {
             "cardBg": "https://danielpatrickkoenig.github.io/shared-app-resources/brick-breaker.png",
-            "bg": ["#332211", "#332211"],
+            "bg": ["#ffd956", "#ffd956"],
             "title": "Brick Breaker",
-            "description": "Browser-based arcade game where players use a paddle to bounce a ball and break bricks. Built with [technologies].",
-            "contribution": "[Your role, e.g. Sole developer]: responsible for [game engine, physics and collision detection, UI development, CSS styling].",
-            "mostProudOf": "[The feature or challenge you are most proud of, and why.]",
+            "description": "Browser-based arcade game where players use a paddle to bounce a ball and break bricks, developed with an AI agent that I built and guided.",
+            "contribution": "Built the game development agent and authored its constitution, producing a game engine that I could easily debug and edit where needed. Also skinned the game.",
+            "mostProudOf": "The quality of the constitution I drafted for the game development agent, which made the process seamless and turned Claude into a great collaborator.",
             "link": "https://danielpatrickkoenig.github.io/brick-breaker/dist/"
         }
     ]
