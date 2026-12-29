@@ -1,0 +1,94 @@
+{
+    "items": [
+        {
+            "cardBg": "https://danielpatrickkoenig.github.io/shared-app-resources/gemquest1.png",
+            "bg": ["#06757e", "#a32dc1"],
+            "title": "Dentsu GemQuest",
+            "description": "Promotional game showcasing Dentsu’s gaming research, built with Vue.js, PixiJS, and Three.js (WebGL).",
+            "contribution": "Developed all UI functionality, CSS, and game mechanics, and rigged the 3D crossbow model.",
+            "mostProudOf": "What began as an internal initiative was later used successfully to sell similar games to clients.",
+            "link": "https://eprize-content.s3.amazonaws.com/dentsugemquest/index.html"
+        },
+        {
+            "cardBg": "https://danielpatrickkoenig.github.io/shared-app-resources/subway1.png",
+            "bg": ["#fab915", "#008938"],
+            "title": "Subway Footlong Season",
+            "description": "Promotional prize-giveaway microsite for Subway members, built with Vue.js and Three.js (WebGL) on a Node.js back end.",
+            "contribution": "As part of a development team, contributed to UI development, CSS styling, animation, and front-end API integration. Owned all 3D modeling and rigging.",
+            "mostProudOf": "Delivering the client’s requested falling potato chip animation, which bridges the game result and the prize reveal. Built with 3D chips in Three.js, it looked realistic and the client was overjoyed.",
+            "video": "video_subway"
+        },
+        {
+            "cardBg": "https://danielpatrickkoenig.github.io/shared-app-resources/gcsym.png",
+            "bg": ["#112211", "#112211"],
+            "title": "GameCube Data Simulator",
+            "description": "Interactive particle-based data visualization with multiple sorting options, filters, and search. Built with React, with data preparation in Python.",
+            "contribution": "Sole developer across the full project: data processing and cleaning, sorting algorithms, UI development, and CSS styling.",
+            "mostProudOf": "Building it purely for fun, as an opportunity to combine my Python and front-end development skills.",
+            "link": "https://danielpatrickkoenig.github.io/n64-sym/build/index.html"
+        },
+        {
+            "cardBg": "https://danielpatrickkoenig.github.io/shared-app-resources/kovak.png",
+            "bg": ["#d4e9e2", "#513d2c"],
+            "title": "Spirit of Kovak",
+            "description": "Browser game built in Vue.js to celebrate Kovak, a bard from my D&D campaign who fell into a pit and died in our very first session.",
+            "contribution": "Designed and developed the game, including the game engine, UI, and CSS styling.",
+            "mostProudOf": "The joy and laughter it brought to the other players in the campaign.",
+            "link": "https://danielpatrickkoenig.github.io/spirit-of-kovak/dist/index.html"
+        },
+        {
+            "cardBg": "https://danielpatrickkoenig.github.io/shared-app-resources/crisscrosscrush.png",
+            "bg": ["#0066ee", "#0066ee"],
+            "title": "Criss Cross Crush",
+            "description": "Grid-based puzzle game where players slide entire rows and columns to form target patterns and destroy groups of blocks. Built with Vue.js on a platform-agnostic JavaScript game engine.",
+            "contribution": "Sole developer: built the game engine, UI, and CSS styling.",
+            "mostProudOf": "Architecting the block-sliding game engine and a reusable renderless component that supports any type of block-sliding game.",
+            "link": "https://danielpatrickkoenig.github.io/criss-cross-demo/dist/index.html"
+        },
+        {
+            "cardBg": "https://danielpatrickkoenig.github.io/shared-app-resources/pipe-connector.png",
+            "bg": ["#112233", "#112233"],
+            "title": "Pipe Connector",
+            "description": "Browser-based puzzle game where players connect pipe pieces to complete a continuous path. Built with [technologies].",
+            "contribution": "[Your role, e.g. Sole developer]: responsible for [game logic, UI development, CSS styling].",
+            "mostProudOf": "[The feature or challenge you are most proud of, and why.]",
+            "link": "https://danielpatrickkoenig.github.io/pipes/dist/"
+        },
+        {
+            "cardBg": "https://danielpatrickkoenig.github.io/shared-app-resources/dunkin1.png",
+            "bg": ["#ef6a00", "#c63663"],
+            "title": "Dunkin' Summer",
+            "description": "Promotional prize-giveaway microsite featuring a mini golf game, built with Vue.js, PixiJS, and Three.js (WebGL) on a Node.js back end.",
+            "contribution": "As a member of the development team, developed the animation and the mini golf game, and contributed to UI development, CSS styling, front-end API integration, and 3D modeling.",
+            "mostProudOf": "The mini golf game, developed entirely in Three.js.",
+            "demo": "https://danielpatrickkoenig.github.io/shared-app-resources/dunkin_summer_golf/build/index.html"
+        },
+        {
+            "cardBg": "https://danielpatrickkoenig.github.io/shared-app-resources/dunkin2.png",
+            "bg": ["#ef6a00", "#ef6a00"],
+            "title": "Dunkin' at Home Extras",
+            "description": "Loyalty program where users complete activities, upload receipts, and earn rewards. Built with Vue.js and Node.js.",
+            "contribution": "As an original member of the development team, contributed to UI development, CSS styling, and API integration.",
+            "mostProudOf": "Solving a problem area in the build: I made it my mission to get the drawer component working properly and as gracefully as possible.",
+            "link": "https://www.dunkinextras.com"
+        },
+        {
+            "cardBg": "https://danielpatrickkoenig.github.io/shared-app-resources/synchrony1.png",
+            "bg": ["#006899", "#fbc600"],
+            "title": "Synchrony Let's Get Digital",
+            "description": "Promotional prize-giveaway microsite for Synchrony members, built with Vue.js on a Node.js back end. Its pachinko game relied on a companion React, Three.js, and Cannon.js app that simulated the falling ball.",
+            "contribution": "As part of the development team, built the simulator that provided every scenario used by the game, and contributed to UI development, CSS styling, animation, and front-end API integration.",
+            "mostProudOf": "Solving a hard physics problem: players could drop the ball from any position, yet it had to land in an API-determined bucket. Using Cannon.js to simulate multiple scenarios from every start position to all five buckets made the outcome look random and spontaneous.",
+            "video": "video_synchronyLGD"
+        },
+        {
+            "cardBg": "https://danielpatrickkoenig.github.io/shared-app-resources/brick-breaker.png",
+            "bg": ["#332211", "#332211"],
+            "title": "Brick Breaker",
+            "description": "Browser-based arcade game where players use a paddle to bounce a ball and break bricks. Built with [technologies].",
+            "contribution": "[Your role, e.g. Sole developer]: responsible for [game engine, physics and collision detection, UI development, CSS styling].",
+            "mostProudOf": "[The feature or challenge you are most proud of, and why.]",
+            "link": "https://danielpatrickkoenig.github.io/brick-breaker/dist/"
+        }
+    ]
+}
